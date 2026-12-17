@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 550" width="1080" height="550" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Estimated replay thresholds and observed step savings</title>
+<desc id="desc">On H100 the blue bands bracket the observed 5% step penalty, orange diamonds mark the three-probe estimate, and K is the selected grid width. Each teal dot measures the time saved by replay over eager for a tested width above 2,048 through K.</desc>
+
+<rect x="0" y="0" width="1080" height="550" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<g id="head">
+<text x="24" y="33" font-size="22" fill="#142D46" font-weight="700" text-anchor="start">Nine H100 starts across three models</text><text x="24" y="68" font-size="17" fill="#435D73" font-weight="700" text-anchor="start">Model</text><text x="188" y="68" font-size="17" fill="#435D73" font-weight="700" text-anchor="start">Setup</text><text x="479" y="68" font-size="18" fill="#142D46" font-weight="700" text-anchor="middle">Switch threshold in tokens</text><text x="724" y="68" font-size="17" fill="#142D46" font-weight="700" text-anchor="middle">Keep to</text><text x="921" y="68" font-size="18" fill="#007568" font-weight="700" text-anchor="middle">Step time saved by replay</text><text x="921" y="94" font-size="16" fill="#435D73" font-weight="400" text-anchor="middle">2,048 &lt; width ≤ K</text><text x="724" y="94" font-size="17" fill="#435D73" font-weight="700" text-anchor="middle">K</text><rect x="314" y="83" width="26" height="12" rx="1" fill="#B3D4F2" stroke="none" stroke-width="1"/><path d="M314 81 L314 97" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M340 81 L340 97" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><text x="349" y="94" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">Measured 5% band</text><path d="M508 82l7 7 -7 7 -7 -7Z" fill="#C14B0D" stroke="#FFFFFF" stroke-width="1.4"/><text x="523" y="94" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">Startup estimate</text>
+</g>
+<rect x="14" y="139" width="1052" height="40" rx="0" fill="#F2F6FA" stroke="none" stroke-width="1"/><rect x="14" y="259" width="1052" height="80" rx="0" fill="#F2F6FA" stroke="none" stroke-width="1"/><rect x="14" y="419" width="1052" height="80" rx="0" fill="#F2F6FA" stroke="none" stroke-width="1"/><path d="M14 139 L1066 139" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><path d="M14 179 L1066 179" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><path d="M14 259 L1066 259" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><path d="M14 499 L1066 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><path d="M309 139 L309 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><text x="309" y="127" font-size="15" fill="#435D73" font-weight="400" text-anchor="middle">1,536</text><path d="M358.71 139 L358.71 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><text x="358.71" y="127" font-size="15" fill="#435D73" font-weight="400" text-anchor="middle">2,048</text><path d="M458.14 139 L458.14 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><text x="458.14" y="127" font-size="15" fill="#435D73" font-weight="400" text-anchor="middle">3,072</text><path d="M557.57 139 L557.57 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><text x="557.57" y="127" font-size="15" fill="#435D73" font-weight="400" text-anchor="middle">4,096</text><path d="M657 139 L657 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><text x="657" y="127" font-size="15" fill="#435D73" font-weight="400" text-anchor="middle">5,120</text><path d="M804 139 L804 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><text x="804" y="127" font-size="15" fill="#435D73" font-weight="400" text-anchor="middle">0%</text><path d="M851 139 L851 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><text x="851" y="127" font-size="15" fill="#435D73" font-weight="400" text-anchor="middle">5%</text><path d="M898 139 L898 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><text x="898" y="127" font-size="15" fill="#435D73" font-weight="400" text-anchor="middle">10%</text><path d="M945 139 L945 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><text x="945" y="127" font-size="15" fill="#435D73" font-weight="400" text-anchor="middle">15%</text><path d="M992 139 L992 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><text x="992" y="127" font-size="15" fill="#435D73" font-weight="400" text-anchor="middle">20%</text><path d="M1039 139 L1039 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><text x="1039" y="127" font-size="15" fill="#435D73" font-weight="400" text-anchor="middle">25%</text><path d="M684 108 L684 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><path d="M770 55 L770 499" stroke="#CCD9E4" stroke-width="1.1" fill="none" stroke-linejoin="round" /><g id="deployment-ds37Alpha"><title>DeepSeek V4.1 Flash TP8, measured 1792 to 1920, estimate 2048.0, K = 2048</title>
+<text x="24" y="165" font-size="16" fill="#142D46" font-weight="700" text-anchor="start">DeepSeek V4.1 Flash</text><text x="188" y="165" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">TP8</text><rect x="333.86" y="153" width="12.430000000000007" height="12" rx="1" fill="#B3D4F2" stroke="none" stroke-width="1"/><path d="M333.86 151 L333.86 167" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M346.29 151 L346.29 167" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M358.71 151l8 8 -8 8 -8 -8Z" fill="#FFFFFF" stroke="#C14B0D" stroke-width="2.4"/><text x="724" y="165" font-size="17" fill="#142D46" font-weight="700" text-anchor="middle">2,048</text><text x="924" y="164" font-size="15" fill="#435D73" font-weight="400" text-anchor="middle">K = 2,048</text>
+</g>
+<g id="deployment-gfp37Alpha"><title>GLM-5.3 Flash TP8, measured 4352 to 4480, estimate 4538.9, K = 4608</title>
+<text x="24" y="205" font-size="16" fill="#142D46" font-weight="700" text-anchor="start">GLM-5.3 Flash</text><text x="188" y="205" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">TP8</text><rect x="582.43" y="193" width="12.430000000000064" height="12" rx="1" fill="#B3D4F2" stroke="none" stroke-width="1"/><path d="M582.43 191 L582.43 207" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M594.86 191 L594.86 207" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M600.58 191l8 8 -8 8 -8 -8Z" fill="#C14B0D" stroke="#FFFFFF" stroke-width="1.4"/><text x="724" y="205" font-size="17" fill="#142D46" font-weight="700" text-anchor="middle">4,608</text><g id="point-gfp37Alpha-4608"><title>4,608 tokens, 2.65% shorter with replay</title>
+<circle cx="828.9" cy="199" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-gfp37Alpha-4480"><title>4,480 tokens, 4.19% shorter with replay</title>
+<circle cx="843.35" cy="199" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-gfp37Alpha-4352"><title>4,352 tokens, 5.55% shorter with replay</title>
+<circle cx="856.15" cy="199" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-gfp37Alpha-4224"><title>4,224 tokens, 11.01% shorter with replay</title>
+<circle cx="907.51" cy="199" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-gfp37Alpha-4096"><title>4,096 tokens, 12.52% shorter with replay</title>
+<circle cx="921.73" cy="199" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+
+</g>
+<g id="deployment-gfp37NVMarlin"><title>GLM-5.3 Flash TP8 · NVFP4, measured 2816 to 2944, estimate 2753.7, K = 2816</title>
+<text x="24" y="245" font-size="16" fill="#142D46" font-weight="700" text-anchor="start">GLM-5.3 Flash</text><text x="188" y="245" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">TP8 · NVFP4</text><rect x="433.29" y="233" width="12.419999999999959" height="12" rx="1" fill="#B3D4F2" stroke="none" stroke-width="1"/><path d="M433.29 231 L433.29 247" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M445.71 231 L445.71 247" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M427.23 231l8 8 -8 8 -8 -8Z" fill="#C14B0D" stroke="#FFFFFF" stroke-width="1.4"/><text x="724" y="245" font-size="17" fill="#142D46" font-weight="700" text-anchor="middle">2,816</text><g id="point-gfp37NVMarlin-2816"><title>2,816 tokens, 5.23% shorter with replay</title>
+<circle cx="853.13" cy="239" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-gfp37NVMarlin-2560"><title>2,560 tokens, 10.09% shorter with replay</title>
+<circle cx="898.89" cy="239" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+
+</g>
+<g id="deployment-qfp37NoEP"><title>Qwen3.8 Flash Next TP4, measured 2560 to 2688, estimate 2751.7, K = 2816</title>
+<text x="24" y="285" font-size="16" fill="#142D46" font-weight="700" text-anchor="start">Qwen3.8 Flash Next</text><text x="188" y="285" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">TP4</text><rect x="408.43" y="273" width="12.430000000000007" height="12" rx="1" fill="#B3D4F2" stroke="none" stroke-width="1"/><path d="M408.43 271 L408.43 287" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M420.86 271 L420.86 287" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M427.04 271l8 8 -8 8 -8 -8Z" fill="#C14B0D" stroke="#FFFFFF" stroke-width="1.4"/><text x="724" y="285" font-size="17" fill="#142D46" font-weight="700" text-anchor="middle">2,816</text><g id="point-qfp37NoEP-2816"><title>2,816 tokens, 2.40% shorter with replay</title>
+<circle cx="826.59" cy="273" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37NoEP-2688"><title>2,688 tokens, 3.16% shorter with replay</title>
+<circle cx="833.73" cy="285" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37NoEP-2560"><title>2,560 tokens, 7.59% shorter with replay</title>
+<circle cx="875.36" cy="279" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37NoEP-2432"><title>2,432 tokens, 10.34% shorter with replay</title>
+<circle cx="901.19" cy="279" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+
+</g>
+<g id="deployment-qfp37NoEPRepeat"><title>Qwen3.8 Flash Next TP4 · repeat, measured 2560 to 2688, estimate 2733.8, K = 2816</title>
+<text x="24" y="325" font-size="16" fill="#142D46" font-weight="700" text-anchor="start">Qwen3.8 Flash Next</text><text x="188" y="325" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">TP4 · repeat</text><rect x="408.43" y="313" width="12.430000000000007" height="12" rx="1" fill="#B3D4F2" stroke="none" stroke-width="1"/><path d="M408.43 311 L408.43 327" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M420.86 311 L420.86 327" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M425.31 311l8 8 -8 8 -8 -8Z" fill="#C14B0D" stroke="#FFFFFF" stroke-width="1.4"/><text x="724" y="325" font-size="17" fill="#142D46" font-weight="700" text-anchor="middle">2,816</text><g id="point-qfp37NoEPRepeat-2816"><title>2,816 tokens, 2.38% shorter with replay</title>
+<circle cx="826.42" cy="313" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37NoEPRepeat-2688"><title>2,688 tokens, 3.01% shorter with replay</title>
+<circle cx="832.26" cy="325" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37NoEPRepeat-2560"><title>2,560 tokens, 7.57% shorter with replay</title>
+<circle cx="875.19" cy="319" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+
+</g>
+<g id="deployment-qfp37Alpha"><title>Qwen3.8 Flash Next TP4 · EP, measured 3712 to 3840, estimate 3807.8, K = 3840</title>
+<text x="24" y="365" font-size="16" fill="#142D46" font-weight="700" text-anchor="start">Qwen3.8 Flash Next</text><text x="188" y="365" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">TP4 · EP</text><rect x="520.29" y="353" width="12.420000000000073" height="12" rx="1" fill="#B3D4F2" stroke="none" stroke-width="1"/><path d="M520.29 351 L520.29 367" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M532.71 351 L532.71 367" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M529.59 351l8 8 -8 8 -8 -8Z" fill="#C14B0D" stroke="#FFFFFF" stroke-width="1.4"/><text x="724" y="365" font-size="17" fill="#142D46" font-weight="700" text-anchor="middle">3,840</text><g id="point-qfp37Alpha-3840"><title>3,840 tokens, 3.73% shorter with replay</title>
+<circle cx="839.09" cy="359" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37Alpha-3712"><title>3,712 tokens, 6.76% shorter with replay</title>
+<circle cx="867.56" cy="359" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37Alpha-3584"><title>3,584 tokens, 9.76% shorter with replay</title>
+<circle cx="895.75" cy="359" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37Alpha-3072"><title>3,072 tokens, 19.51% shorter with replay</title>
+<circle cx="987.41" cy="359" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+
+</g>
+<g id="deployment-qfp37Async"><title>Qwen3.8 Flash Next TP4 · EP async, measured 3712 to 3840, estimate 3773.0, K = 3840</title>
+<text x="24" y="405" font-size="16" fill="#142D46" font-weight="700" text-anchor="start">Qwen3.8 Flash Next</text><text x="188" y="405" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">TP4 · EP async</text><rect x="520.29" y="393" width="12.420000000000073" height="12" rx="1" fill="#B3D4F2" stroke="none" stroke-width="1"/><path d="M520.29 391 L520.29 407" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M532.71 391 L532.71 407" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M526.21 391l8 8 -8 8 -8 -8Z" fill="#C14B0D" stroke="#FFFFFF" stroke-width="1.4"/><text x="724" y="405" font-size="17" fill="#142D46" font-weight="700" text-anchor="middle">3,840</text><g id="point-qfp37Async-3840"><title>3,840 tokens, 4.16% shorter with replay</title>
+<circle cx="843.09" cy="399" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37Async-3712"><title>3,712 tokens, 6.63% shorter with replay</title>
+<circle cx="866.33" cy="399" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37Async-3584"><title>3,584 tokens, 9.70% shorter with replay</title>
+<circle cx="895.17" cy="399" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37Async-3072"><title>3,072 tokens, 20.63% shorter with replay</title>
+<circle cx="997.92" cy="399" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+
+</g>
+<g id="deployment-qfp37EightNoEP"><title>Qwen3.8 Flash Next TP8, measured 3840 to 4096, estimate 4247.4, K = 4352</title>
+<text x="24" y="445" font-size="16" fill="#142D46" font-weight="700" text-anchor="start">Qwen3.8 Flash Next</text><text x="188" y="445" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">TP8</text><rect x="532.71" y="433" width="24.860000000000014" height="12" rx="1" fill="#B3D4F2" stroke="none" stroke-width="1"/><path d="M532.71 431 L532.71 447" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M557.57 431 L557.57 447" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M572.27 431l8 8 -8 8 -8 -8Z" fill="#C14B0D" stroke="#FFFFFF" stroke-width="1.4"/><text x="724" y="445" font-size="17" fill="#142D46" font-weight="700" text-anchor="middle">4,352</text><g id="point-qfp37EightNoEP-4096"><title>4,096 tokens, 2.86% shorter with replay</title>
+<circle cx="830.92" cy="439" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37EightNoEP-3968"><title>3,968 tokens, 5.07% shorter with replay</title>
+<circle cx="851.66" cy="439" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37EightNoEP-3840"><title>3,840 tokens, 10.16% shorter with replay</title>
+<circle cx="899.52" cy="439" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37EightNoEP-3584"><title>3,584 tokens, 13.11% shorter with replay</title>
+<circle cx="927.23" cy="439" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37EightNoEP-3072"><title>3,072 tokens, 23.85% shorter with replay</title>
+<circle cx="1028.21" cy="439" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+
+</g>
+<g id="deployment-qfp37Eight"><title>Qwen3.8 Flash Next TP8 · EP, measured 4608 to 4736, estimate 4605.5, K = 4608</title>
+<text x="24" y="485" font-size="16" fill="#142D46" font-weight="700" text-anchor="start">Qwen3.8 Flash Next</text><text x="188" y="485" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">TP8 · EP</text><rect x="607.29" y="473" width="12.420000000000073" height="12" rx="1" fill="#B3D4F2" stroke="none" stroke-width="1"/><path d="M607.29 471 L607.29 487" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M619.71 471 L619.71 487" stroke="#195EA3" stroke-width="2" fill="none" stroke-linejoin="round" /><path d="M607.05 471l8 8 -8 8 -8 -8Z" fill="#C14B0D" stroke="#FFFFFF" stroke-width="1.4"/><text x="724" y="485" font-size="17" fill="#142D46" font-weight="700" text-anchor="middle">4,608</text><g id="point-qfp37Eight-4608"><title>4,608 tokens, 6.71% shorter with replay</title>
+<circle cx="867.06" cy="479" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+<g id="point-qfp37Eight-4096"><title>4,096 tokens, 13.79% shorter with replay</title>
+<circle cx="933.59" cy="479" r="5.6" fill="#007568" stroke="#FFFFFF" stroke-width="1.15"/>
+</g>
+
+</g>
+<path d="M31 515l7 7 -7 7 -7 -7Z" fill="#FFFFFF" stroke="#C14B0D" stroke-width="2.4"/><text x="47" y="527" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">Smallest probe retained</text><text x="310" y="527" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">The band brackets the 5% step penalty.</text><circle cx="792" cy="522" r="5" fill="#007568" stroke="none" stroke-width="1"/><text x="805" y="527" font-size="15" fill="#435D73" font-weight="400" text-anchor="start">One dot per retained test width</text><text x="1054" y="32" font-size="17" fill="#435D73" font-weight="400" text-anchor="end">2 × Intel Xeon Platinum 8480+   ·   H100 80 GB</text>
+</svg>
